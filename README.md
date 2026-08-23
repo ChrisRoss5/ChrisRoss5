@@ -80,7 +80,7 @@
 </tr>
 <tr>
 <td valign="middle" align="left"><details>
-<summary><img src="https://raw.githubusercontent.com/ChrisRoss5/portfolio/master/src/assets/webp-app-logos/Search%20by%20SubtitlesCC%20for%20Youtube%E2%84%A2.webp" width="22" height="22" align="top" alt=""><small> Search by Subtitles/CC for Youtube™</small></summary>
+<summary><img src="https://raw.githubusercontent.com/ChrisRoss5/portfolio/master/src/assets/webp-app-logos/Search%20by%20SubtitlesCC%20for%20Youtube%E2%84%A2.webp" width="22" height="22" align="top" alt=""> Search by Subtitles for Youtube™</summary>
 <p>A browser extension that adds a search option to find videos with subtitles in the selected language.</p>
 <img src="https://raw.githubusercontent.com/ChrisRoss5/portfolio/master/src/assets/png-app-screenshots/Search%20by%20SubtitlesCC%20for%20Youtube%E2%84%A2.png" width="280" alt="Search by Subtitles/CC for Youtube™">
 </details></td>
