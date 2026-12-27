@@ -44,7 +44,7 @@
 </tr>
 <tr>
 <td valign="middle" align="left"><details>
-<summary><img src="https://raw.githubusercontent.com/ChrisRoss5/smoothzoom/master/dist/img/icon-128.png" width="22" height="22" align="top" alt=""> SmoothZoom – Quick Page Zoom</summary>
+<summary><img src="https://raw.githubusercontent.com/ChrisRoss5/smoothzoom/master/src/img/icon-128.png" width="22" height="22" align="top" alt=""> SmoothZoom – Quick Page Zoom</summary>
 <p>A browser extension that enables zooming into content (mouse pinch-to-zoom). Try now without installation: zoom.k1k1.dev. Deployed on Cloudflare Pages.</p>
 <img src="https://raw.githubusercontent.com/ChrisRoss5/portfolio/master/src/assets/png-app-screenshots/SmoothZoom%20%E2%80%93%20Quick%20Page%20Zoom.png" width="280" alt="SmoothZoom – Quick Page Zoom">
 </details></td>
